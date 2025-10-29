@@ -1,0 +1,9 @@
+128*
+256*
+*.log
+wandb
+_*
+.vscode
+kanji_training_data_*
+*.csv
+
